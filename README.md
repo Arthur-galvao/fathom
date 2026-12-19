@@ -2,11 +2,11 @@
 
 ## In English
 
-`fathom` is a universal, generalist research skill for coding agents (OpenCode, Claude Code and similar SKILL.md-compatible harnesses). Version 1.8.1 runs a broad-to-narrow funnel — frame the question, prime context behind a firewall, discover the domain's instruments, nominate broadly, shortlist with relation and catalogue hops, verify at primary artifacts, fit-test/satisfice, decide and report — for any topic: products, models, papers, facts, concepts, designs. It answers with a decision first, evidence strength matched to the claim, and a coverage receipt — not a listicle.
+`fathom` is a universal, generalist research skill for coding agents — built for **Google Antigravity (Gemini)** as its primary harness, and compatible with any harness that loads folders containing a `SKILL.md` (for example OpenCode). Version 1.8.2 runs a broad-to-narrow funnel — frame the question, prime context behind a firewall, discover the domain's instruments, nominate broadly, shortlist with relation and catalogue hops, verify at primary artifacts, fit-test/satisfice, decide and report — for any topic: products, models, papers, facts, concepts, designs. It answers with a decision first, evidence strength matched to the claim, and a coverage receipt — not a listicle.
 
 ## O que é
 
-`fathom` (v1.8.1) é uma skill de pesquisa universal e generalista para agentes de código que suportam skills em pasta com `SKILL.md`. O nome vem de *to fathom* — ir até o fundo, medir a profundidade: o método desce do amplo até o artefato primário. É um funil do amplo para o estreito — enquadra a pergunta, prepara contexto sob firewall, descobre os instrumentos que a própria área já tem, nomeia candidatos por vários canais independentes, faz shortlist com hops de relação e de catálogo, verifica no artefato primário, testa o fit e só então decide — e serve para qualquer tema: produtos e serviços, modelos e arquiteturas, papers e ideias, fatos e estatísticas, conceitos e teorias, designs e estratégias. Não é específico de nenhum domínio e não substitui julgamento: entrega um processo verificável para o agente pesquisar, comparar e recomendar com honestidade sobre o que é fato, o que é estimativa e o que ficou sem cobertura.
+`fathom` (v1.8.2) é uma skill de pesquisa universal e generalista para agentes de código que suportam skills em pasta com `SKILL.md` — alvo principal: **Google Antigravity (Gemini)**; também funciona em qualquer harness compatível (ex.: OpenCode). O nome vem de *to fathom* — ir até o fundo, medir a profundidade: o método desce do amplo até o artefato primário. É um funil do amplo para o estreito — enquadra a pergunta, prepara contexto sob firewall, descobre os instrumentos que a própria área já tem, nomeia candidatos por vários canais independentes, faz shortlist com hops de relação e de catálogo, verifica no artefato primário, testa o fit e só então decide — e serve para qualquer tema: produtos e serviços, modelos e arquiteturas, papers e ideias, fatos e estatísticas, conceitos e teorias, designs e estratégias. Não é específico de nenhum domínio e não substitui julgamento: entrega um processo verificável para o agente pesquisar, comparar e recomendar com honestidade sobre o que é fato, o que é estimativa e o que ficou sem cobertura.
 
 ## O problema
 
@@ -21,7 +21,7 @@ Agentes de código pesquisam mal de formas previsíveis:
 
 O `fathom` existe para fechar essas portas: o funil nomeia, o artefato primário verifica, o teste de fit decide, e o relatório mostra o que foi coberto e o que ficou de fora.
 
-## O funil (v1.8.1)
+## O funil (v1.8.2)
 
 | Etapa | O que faz, em uma linha |
 |---|---|
@@ -55,26 +55,40 @@ O `fathom` existe para fechar essas portas: o funil nomeia, o artefato primário
 
 ## Instalação
 
-A skill é uma pasta com `SKILL.md` dentro do diretório de skills do harness.
+A skill é uma pasta com `SKILL.md` dentro do diretório de skills do harness. O alvo principal é o **Google Antigravity (Gemini)** — App, CLI e IDE —, que carrega a skill automaticamente pela `description` do frontmatter ou pelo slash command `/fathom`.
 
-OpenCode:
+### Google Antigravity (Gemini)
 
-- Linux/macOS: `~/.config/opencode/skills/fathom/SKILL.md`
-- Windows: `C:\Users\<você>\.config\opencode\skills\fathom\SKILL.md`
+Locais que o Antigravity lê (documentação oficial, verificada em 2026-12):
 
-Claude Code:
+- **Global (App + CLI + IDE):** `~/.gemini/config/skills/fathom/SKILL.md`
+  - Windows: `C:\Users\<você>\.gemini\config\skills\fathom\SKILL.md`
+- **Por workspace/projeto (commite no repo):** `<workspace>/.agents/skills/fathom/SKILL.md`
+- **Cross-tool global (também lido pelo Antigravity):** `~/.agents/skills/fathom/SKILL.md`
+- **Antigravity CLI (standalone):** além dos acima, lê `~/.gemini/antigravity-cli/skills/fathom/SKILL.md` e `~/.gemini/skills/fathom/SKILL.md` (o App não lê esses dois)
 
-- Pessoal: `~/.claude/skills/fathom/SKILL.md`
-- De projeto: `<projeto>/.claude/skills/fathom/SKILL.md`
-
-Clonar e copiar a pasta:
+Instalação global (Linux/macOS):
 
 ```bash
 git clone https://github.com/Arthur-galvao/fathom.git
-# copie a pasta fathom/ para ~/.config/opencode/skills/ ou ~/.claude/skills/
+mkdir -p ~/.gemini/config/skills/fathom
+cp fathom/SKILL.md ~/.gemini/config/skills/fathom/SKILL.md
 ```
 
-Ou crie a pasta de destino manualmente e copie `SKILL.md` (os demais arquivos são documentação) para dentro dela. Em harnesses que suportam skills, a skill é carregada automaticamente pela `description` do frontmatter; também pode ser invocada explicitamente (pelo nome `fathom` ou pelo caminho do `SKILL.md`) quando o harness oferecer esse comando.
+Instalação global (Windows/PowerShell):
+
+```powershell
+git clone https://github.com/Arthur-galvao/fathom.git
+New-Item -ItemType Directory -Force "$HOME\.gemini\config\skills\fathom" | Out-Null
+Copy-Item fathom\SKILL.md "$HOME\.gemini\config\skills\fathom\SKILL.md"
+```
+
+Ou copie só o `SKILL.md` para a pasta de destino (os demais arquivos do repo são documentação). No Antigravity, se adicionar a skill com o CLI aberto, rode `/skills reload`; no App/IDE ela aparece em **Customizations › Skills**.
+
+### Outros harnesses compatíveis (Agent Skills / `SKILL.md`)
+
+- **OpenCode:** `~/.config/opencode/skills/fathom/SKILL.md` (Windows: `C:\Users\<você>\.config\opencode\skills\fathom\SKILL.md`).
+- Qualquer harness que leia o padrão aberto Agent Skills (pasta com `SKILL.md`) usa o mesmo arquivo.
 
 ## Como usar
 
@@ -86,6 +100,8 @@ Exemplos de perguntas (genéricas, de qualquer área):
 - "Compare os modelos/arquiteturas dessa categoria para o meu uso no meu hardware."
 - "Que estratégia reduz o custo de T sem passar do limite L?"
 - "Qual é o estado da arte em D nos últimos 90 dias?"
+
+No **Antigravity**, a skill é ativada sozinha pela `description` quando a pergunta combina — ou explicitamente com `/fathom` no prompt; no CLI, `/skills reload` atualiza a lista de skills sem reiniciar a sessão.
 
 O que esperar da saída:
 
@@ -108,7 +124,7 @@ O resultado depende do modelo: a skill organiza o processo, os critérios e o fo
 
 ## Arquivos
 
-- `SKILL.md` — a skill em si: frontmatter YAML (`name`, `description`, `metadata`) e o método completo para o agente.
+- `SKILL.md` — a skill em si: frontmatter YAML (`name`, `description`, `license: MIT`, `metadata`) e o método completo para o agente.
 - `README.md` — este arquivo.
 - `LICENSE` — licença MIT.
 - `CHANGELOG.md` — histórico de versões.

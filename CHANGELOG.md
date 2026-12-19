@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.8.2 — 2026-12-19
+
+- **Foco em Google Antigravity (Gemini):** instalação e uso documentados com os caminhos oficiais do Antigravity — global `~/.gemini/config/skills/fathom/SKILL.md` (App + CLI + IDE), workspace `<workspace>/.agents/skills/fathom/SKILL.md`, cross-tool `~/.agents/skills/` e CLI standalone `~/.gemini/antigravity-cli/skills/` + `~/.gemini/skills/` — com ativação automática pela `description` e slash command `/fathom`; OpenCode mantido como harness compatível; a documentação de instalação foi reorientada só para o Antigravity (outros harnesses fora).
+- **Licença MIT explícita:** `license: MIT` adicionado ao frontmatter de `SKILL.md`; `LICENSE` (MIT, Copyright (c) 2026 Arthur Galvão) e seção de licença no README mantidos. Método inalterado; `version` = 1.8.2.
+
 ## 1.8.1 — 2026-12-19
 
 - **Renomeado para Fathom (`fathom`):** a skill deixou de se chamar `arthur-research` e passou a ser **Fathom** — *to fathom* = ir até o fundo, medir a profundidade; nome curto, criativo e generalista para o funil que desce do amplo até o artefato primário.

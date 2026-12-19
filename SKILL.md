@@ -1,9 +1,10 @@
 ---
 name: fathom
 description: "Fathom — universal research funnel for any question: facts, concepts, theories, methods, architectures, models, tools, products, ideas. Frame the task in a constraint/acceptance card; run an unconditional prior-context primer behind a firewall (vocabulary only); discover the domain's own instruments; nominate broadly across independent channels incl. enumerated property-first queries; shortlist with relation and brand/catalogue hops; verify at exact primary artifacts; fit-test and satisfice; report decision first with evidence grade, frontier option and a coverage receipt. Use for any research, survey, comparison or recommendation — technical or not — and when writing or coordinating research briefs. 2026-12-19."
+license: MIT
 metadata:
   origin: arthur-method-2026-12-19
-  version: "1.8.1"
+  version: "1.8.2"
   scope: universal
 ---
 
