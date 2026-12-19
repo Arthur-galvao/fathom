@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.8.1 — 2026-12-19
+
+- **Renomeado para Fathom (`fathom`):** a skill deixou de se chamar `arthur-research` e passou a ser **Fathom** — *to fathom* = ir até o fundo, medir a profundidade; nome curto, criativo e generalista para o funil que desce do amplo até o artefato primário.
+- Mudanças: `name: fathom` no frontmatter; título e texto do `SKILL.md` neutralizados ("Fathom"); pasta de instalação `fathom/`; repositório `Arthur-galvao/fathom`; referências no README atualizadas. **Método inalterado** em relação à 1.8.0; `version` = 1.8.1.
+
 ## 1.8.0 — 2026-12-19
 
 - **Renumbering:** instrument discovery moved from Step 0.5 (v1.7.0) to **Step 1**; the prior-context primer takes **Step 0.5**; the coverage receipt grew from 5 to **6 numbered entries**.

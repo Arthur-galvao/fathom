@@ -1,12 +1,12 @@
-# arthur-research
+# fathom
 
 ## In English
 
-`arthur-research` is a universal, generalist research skill for coding agents (OpenCode, Claude Code and similar SKILL.md-compatible harnesses). Version 1.8.0 runs a broad-to-narrow funnel — frame the question, prime context behind a firewall, discover the domain's instruments, nominate broadly, shortlist with relation and catalogue hops, verify at primary artifacts, fit-test/satisfice, decide and report — for any topic: products, models, papers, facts, concepts, designs. It answers with a decision first, evidence strength matched to the claim, and a coverage receipt — not a listicle.
+`fathom` is a universal, generalist research skill for coding agents (OpenCode, Claude Code and similar SKILL.md-compatible harnesses). Version 1.8.1 runs a broad-to-narrow funnel — frame the question, prime context behind a firewall, discover the domain's instruments, nominate broadly, shortlist with relation and catalogue hops, verify at primary artifacts, fit-test/satisfice, decide and report — for any topic: products, models, papers, facts, concepts, designs. It answers with a decision first, evidence strength matched to the claim, and a coverage receipt — not a listicle.
 
 ## O que é
 
-`arthur-research` (v1.8.0) é uma skill de pesquisa universal e generalista para agentes de código que suportam skills em pasta com `SKILL.md`. O método é um funil do amplo para o estreito — enquadra a pergunta, prepara contexto sob firewall, descobre os instrumentos que a própria área já tem, nomeia candidatos por vários canais independentes, faz shortlist com hops de relação e de catálogo, verifica no artefato primário, testa o fit e só então decide — e serve para qualquer tema: produtos e serviços, modelos e arquiteturas, papers e ideias, fatos e estatísticas, conceitos e teorias, designs e estratégias. Não é específico de nenhum domínio e não substitui julgamento: entrega um processo verificável para o agente pesquisar, comparar e recomendar com honestidade sobre o que é fato, o que é estimativa e o que ficou sem cobertura.
+`fathom` (v1.8.1) é uma skill de pesquisa universal e generalista para agentes de código que suportam skills em pasta com `SKILL.md`. O nome vem de *to fathom* — ir até o fundo, medir a profundidade: o método desce do amplo até o artefato primário. É um funil do amplo para o estreito — enquadra a pergunta, prepara contexto sob firewall, descobre os instrumentos que a própria área já tem, nomeia candidatos por vários canais independentes, faz shortlist com hops de relação e de catálogo, verifica no artefato primário, testa o fit e só então decide — e serve para qualquer tema: produtos e serviços, modelos e arquiteturas, papers e ideias, fatos e estatísticas, conceitos e teorias, designs e estratégias. Não é específico de nenhum domínio e não substitui julgamento: entrega um processo verificável para o agente pesquisar, comparar e recomendar com honestidade sobre o que é fato, o que é estimativa e o que ficou sem cobertura.
 
 ## O problema
 
@@ -19,9 +19,9 @@ Agentes de código pesquisam mal de formas previsíveis:
 - Deixam uma heurística de fit decidir sozinha, cortando quem errou a borda por pouco e escondendo que o teste foi sintético.
 - Escondem lacunas de cobertura: dizem "melhor" sem varrer os índices, sem tentar rota alternativa em site bloqueado e sem checar saturação de canais.
 
-O `arthur-research` existe para fechar essas portas: o funil nomeia, o artefato primário verifica, o teste de fit decide, e o relatório mostra o que foi coberto e o que ficou de fora.
+O `fathom` existe para fechar essas portas: o funil nomeia, o artefato primário verifica, o teste de fit decide, e o relatório mostra o que foi coberto e o que ficou de fora.
 
-## O funil (v1.8.0)
+## O funil (v1.8.1)
 
 | Etapa | O que faz, em uma linha |
 |---|---|
@@ -59,22 +59,22 @@ A skill é uma pasta com `SKILL.md` dentro do diretório de skills do harness.
 
 OpenCode:
 
-- Linux/macOS: `~/.config/opencode/skills/arthur-research/SKILL.md`
-- Windows: `C:\Users\<você>\.config\opencode\skills\arthur-research\SKILL.md`
+- Linux/macOS: `~/.config/opencode/skills/fathom/SKILL.md`
+- Windows: `C:\Users\<você>\.config\opencode\skills\fathom\SKILL.md`
 
 Claude Code:
 
-- Pessoal: `~/.claude/skills/arthur-research/SKILL.md`
-- De projeto: `<projeto>/.claude/skills/arthur-research/SKILL.md`
+- Pessoal: `~/.claude/skills/fathom/SKILL.md`
+- De projeto: `<projeto>/.claude/skills/fathom/SKILL.md`
 
 Clonar e copiar a pasta:
 
 ```bash
-git clone https://github.com/Arthur-galvao/arthur-research.git
-# copie a pasta arthur-research/ para ~/.config/opencode/skills/ ou ~/.claude/skills/
+git clone https://github.com/Arthur-galvao/fathom.git
+# copie a pasta fathom/ para ~/.config/opencode/skills/ ou ~/.claude/skills/
 ```
 
-Ou crie a pasta de destino manualmente e copie `SKILL.md` (e os demais arquivos do repositório) para dentro dela. Em harnesses que suportam skills, a skill é carregada automaticamente pela `description` do frontmatter; também pode ser invocada explicitamente (pelo nome `arthur-research` ou pelo caminho do `SKILL.md`) quando o harness oferecer esse comando.
+Ou crie a pasta de destino manualmente e copie `SKILL.md` (os demais arquivos são documentação) para dentro dela. Em harnesses que suportam skills, a skill é carregada automaticamente pela `description` do frontmatter; também pode ser invocada explicitamente (pelo nome `fathom` ou pelo caminho do `SKILL.md`) quando o harness oferecer esse comando.
 
 ## Como usar
 

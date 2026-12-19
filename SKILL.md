@@ -1,15 +1,15 @@
 ---
-name: arthur-research
-description: "Universal research funnel for any question — facts, concepts, theories, methods, architectures, models, tools, products, ideas. Frame the task in a constraint/acceptance card; run an unconditional prior-context primer behind a firewall (vocabulary only); discover the domain's own instruments; nominate broadly across independent channels incl. enumerated property-first queries; shortlist with relation and brand/catalogue hops; verify at exact primary artifacts; fit-test and satisfice; report decision first with evidence grade, frontier option and a coverage receipt. Use for any research, survey, comparison or recommendation — technical or not — and when writing or coordinating research briefs. 2026-12-19."
+name: fathom
+description: "Fathom — universal research funnel for any question: facts, concepts, theories, methods, architectures, models, tools, products, ideas. Frame the task in a constraint/acceptance card; run an unconditional prior-context primer behind a firewall (vocabulary only); discover the domain's own instruments; nominate broadly across independent channels incl. enumerated property-first queries; shortlist with relation and brand/catalogue hops; verify at exact primary artifacts; fit-test and satisfice; report decision first with evidence grade, frontier option and a coverage receipt. Use for any research, survey, comparison or recommendation — technical or not — and when writing or coordinating research briefs. 2026-12-19."
 metadata:
   origin: arthur-method-2026-12-19
-  version: "1.8.0"
+  version: "1.8.1"
   scope: universal
 ---
 
-# Arthur Research System — universal funnel
+# Fathom — universal research funnel
 
-Not model-only and not product-only: Arthur uses this flow for **every** research question — a fact, a concept, a theory, a method, an architecture, a tool, an idea, a product, a strategy. A funnel, not a search. Each layer is used for what it is good at: the primer **orients**, the broad layer **nominates**, the primary artifact **verifies**, the fit test **decides**. Start wide, end narrow, discard fast, harvest in passing.
+Not model-only and not product-only: Fathom is used for **every** research question — a fact, a concept, a theory, a method, an architecture, a tool, an idea, a product, a strategy. To fathom is to go to the bottom of something and measure its depth. A funnel, not a search. Each layer is used for what it is good at: the primer **orients**, the broad layer **nominates**, the primary artifact **verifies**, the fit test **decides**. Start wide, end narrow, discard fast, harvest in passing.
 
 Pairs with `deep-research` (multi-agent orchestration): `deep-research` says how to split and coordinate; this skill says how to search, judge and report.
 
