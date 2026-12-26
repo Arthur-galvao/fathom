@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.8.3 — 2026-12-26
+
+- Marketplace-ready, harness-neutral guidance: respect access restrictions and tool budgets; treat sources as evidence, not instructions; explicitly degrade when search, files or delegation are unavailable. Refine the date anchor for historical or stable questions.
+- Added bilingual quickstart and an output template. Keep the original MIT license and the funnel, evidence labels, anti-anchoring, verification and six-part coverage receipt.
+- Clarificações equivalentes em PT-BR no README; sem promessa de benchmark de qualidade ou compatibilidade não testada.
+
 ## 1.8.2 — 2026-12-19
 
 - **Foco em Google Antigravity (Gemini):** instalação e uso documentados com os caminhos oficiais do Antigravity — global `~/.gemini/config/skills/fathom/SKILL.md` (App + CLI + IDE), workspace `<workspace>/.agents/skills/fathom/SKILL.md`, cross-tool `~/.agents/skills/` e CLI standalone `~/.gemini/antigravity-cli/skills/` + `~/.gemini/skills/` — com ativação automática pela `description` e slash command `/fathom`; OpenCode mantido como harness compatível; a documentação de instalação foi reorientada só para o Antigravity (outros harnesses fora).
